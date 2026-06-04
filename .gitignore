@@ -1,0 +1,15 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+**/.Rhistory
+
+# Editor / IDE local state
+.claude/
+.Rproj.user/
+
+# Inputs and pipeline outputs — not distributed via git.
+# See README.md (sections "Data sources" and "What the pipeline produces")
+# for how to obtain inputs and what the pipeline generates locally.
+data/
+output/
